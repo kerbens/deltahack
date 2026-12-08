@@ -1,6 +1,9 @@
 # Photo credits
 
-All photos are placeholders from [Unsplash](https://unsplash.com), used under the
+The About me portrait (`about-kerbens-*.webp`) is Kerbens Prospere's own photo.
+It is cropped to 4:5, saved without metadata, and shown without the warm grade.
+
+All other photos are placeholders from [Unsplash](https://unsplash.com), used under the
 [Unsplash License](https://unsplash.com/license): free for commercial and
 non-commercial use, no permission needed. Credit is appreciated, not required.
 Swap them for photos of your own farms, teas and tasting room before launch.

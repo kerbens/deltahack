@@ -7,6 +7,7 @@
   <!-- Search and sharing -->
   <title>Leaf &amp; Ember | Organic loose-leaf tea from small farms, Burlington VT</title>
   <meta name="description" content="Organic single-origin loose-leaf tea from eleven small farms in Japan, Taiwan, Darjeeling and Yunnan. Shop online, or taste before you buy at our tasting room in Burlington, Vermont.">
+  <meta name="author" content="Kerbens Prospere">
   <link rel="canonical" href="https://leafandember.com/">
   <meta name="theme-color" content="#efebdd">
 
@@ -188,6 +189,11 @@
 
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- School-project note. The page is public, so it says up front that the shop is made up. -->
+  <aside class="project-note" aria-label="Project note">
+    <p>A school project by <a href="#about">Kerbens Prospere</a>. Leaf &amp; Ember is a made-up shop, so the reviews, address and prices are examples, and nothing here is for sale.</p>
+  </aside>
 
   <!-- The header turns translucent once this marker scrolls out of view. -->
   <div class="sentinel" id="top-sentinel" aria-hidden="true"></div>
@@ -1241,6 +1247,34 @@
         </div>
       </div>
     </section>
+
+    <!-- =================================================================
+         About me: the student who made this site. Edit the text and photo here.
+         ================================================================= -->
+    <section class="band about" id="about" aria-labelledby="about-title">
+      <div class="wrap grid-12 about__grid">
+        <div class="about__text" data-reveal>
+          <h2 id="about-title">Hi, I'm Kerbens</h2>
+          <p>I'm Kerbens Prospere, a student in Deerfield Beach, Florida. This site is my school project.</p>
+          <p>Leaf &amp; Ember is a made-up shop with a website that works like a real one: you can fill a cart, take the tea quiz and time a steep. I made it with Claude, an AI assistant, in HTML, CSS and JavaScript.</p>
+          <h3 class="about__try-title">Things to try</h3>
+          <ul class="about__try" role="list">
+            <li><a href="#find">Take the tea quiz</a></li>
+            <li><a href="#brew">Time a steep in the brewing guide</a></li>
+            <li><a href="#shop">Add a tea to your cart</a></li>
+          </ul>
+        </div>
+
+        <figure class="about__media" data-reveal style="--delay: 120ms">
+          <div class="about__photo media">
+            <img src="images/about-kerbens-1000.webp" srcset="images/about-kerbens-600.webp 600w, images/about-kerbens-1000.webp 1000w"
+                 sizes="(min-width: 900px) 36vw, (min-width: 520px) 440px, 100vw" width="1000" height="1250" loading="lazy" decoding="async"
+                 alt="Kerbens Prospere in a black suit and glasses, pointing at a hedge of green leaves">
+          </div>
+          <figcaption>Me, pointing out the leaves.</figcaption>
+        </figure>
+      </div>
+    </section>
   </main>
 
   <!-- =====================================================================
@@ -1258,6 +1292,7 @@
           <span>Leaf <span class="logo__amp">&amp;</span> Ember</span>
         </a>
         <p>Organic loose-leaf tea from eleven small farms, packed by hand in Burlington, Vermont.</p>
+        <p class="footer__credit">A school project by <a href="#about">Kerbens Prospere</a> in Deerfield Beach, Florida.</p>
         <ul class="socials" role="list">
           <li>
             <a class="icon-btn" href="https://www.instagram.com/leafandember/" rel="noopener" target="_blank" aria-label="Leaf &amp; Ember on Instagram (opens in a new tab)">
@@ -1294,6 +1329,7 @@
             <li><a href="#brew">Brewing guide</a></li>
             <li><a href="#story">Our story</a></li>
             <li><a href="#letters">The monthly letter</a></li>
+            <li><a href="#about">About me</a></li>
           </ul>
         </div>
         <div class="footer__col">

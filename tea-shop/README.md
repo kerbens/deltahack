@@ -4,6 +4,10 @@ A one-page shop for an organic loose-leaf tea brand with a tasting room in
 Burlington, Vermont. Plain HTML, CSS and JavaScript with no build step and no
 dependencies.
 
+Kerbens Prospere of Deerfield Beach, Florida, made it with Claude as a school
+project. The shop is made up. A note at the top of the page says so, and the
+About me section near the bottom introduces Kerbens.
+
 ```
 tea-shop/
   index.html    the page, meta tags and JSON-LD (Store and 8 Products)

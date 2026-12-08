@@ -2,13 +2,13 @@
    Leaf & Ember: styles.css
    Mobile-first. Rules follow the page from top to bottom.
 
-    1. Tokens            9. Quiz                 17. Footer
-    2. Base             10. Origins (our teas)   18. Cart drawer
-    3. Layout           11. Brewing guide        19. Booking dialog & forms
-    4. Buttons          12. Story                20. Steep timer & toast
-    5. Header & nav     13. Monthly Steep        21. Scroll reveal & motion
-    6. Hero             14. Testimonials         22. Print
-    7. Values           15. Visit
+    1. Tokens            9. Quiz                 17. About me
+    2. Base             10. Origins (our teas)   18. Footer
+    3. Layout           11. Brewing guide        19. Cart drawer
+    4. Buttons          12. Story                20. Booking dialog & forms
+    5. Header & nav     13. Monthly Steep        21. Steep timer & toast
+    6. Hero             14. Testimonials         22. Scroll reveal & motion
+    7. Values           15. Visit                23. Print
     8. Collection       16. Newsletter
    ========================================================================== */
 
@@ -293,6 +293,22 @@ address {
 
 .skip-link:focus {
   top: 12px;
+}
+
+/* School-project note above the header. */
+.project-note {
+  padding: 0.55rem var(--pad-r) 0.55rem var(--pad-l);
+  background: var(--paper-deep);
+  color: var(--ink-soft);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.project-note a {
+  color: var(--ink);
+  font-weight: 600;
 }
 
 /* The skip link lands here; the page itself needs no focus ring. */
@@ -2419,7 +2435,98 @@ body.menu-open .site-header {
 }
 
 
-/* 17. Footer =============================================================== */
+/* 17. About me ============================================================= */
+
+/* The student who made the site: text on the left, portrait on the right. */
+.about__text h2 {
+  font-size: var(--step-4);
+}
+
+.about__text > p {
+  margin-top: 1.25rem;
+  max-width: 44ch;
+  color: var(--ink-soft);
+}
+
+.about__text > p:first-of-type {
+  margin-top: 1.75rem;
+  font-size: var(--step-1);
+  color: var(--ink);
+}
+
+.about__try-title {
+  margin-top: 2.25rem;
+  font-size: var(--step-1);
+}
+
+.about__try {
+  display: grid;
+  gap: 0.65rem;
+  margin-top: 0.9rem;
+}
+
+/* Each link gets the leaf from the logo as its bullet. */
+.about__try li {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.about__try li::before {
+  content: "";
+  flex: none;
+  width: 18px;
+  height: 18px;
+  background: var(--moss-600);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M8 32C8 18 18 8 32 8c0 14-10 24-24 24Z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M8 32C8 18 18 8 32 8c0 14-10 24-24 24Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.about__try a {
+  color: var(--moss-800);
+  font-weight: 600;
+}
+
+.about__media {
+  max-width: 440px;
+}
+
+/* Same shape as the story photo. The small top-right corner keeps the raised hand in frame. */
+.about__photo {
+  aspect-ratio: 4 / 5;
+  border-radius: 180px 18px 180px 18px;
+}
+
+/* The portrait keeps its true color, without the warm grade on the shop photos. */
+.about__photo img {
+  filter: none;
+}
+
+.about__media figcaption {
+  margin-top: 0.9rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-variation-settings: "SOFT" 100, "WONK" 0;
+  color: var(--ink-soft);
+}
+
+@media (min-width: 900px) {
+  .about__grid {
+    align-items: center;
+  }
+
+  .about__text {
+    grid-column: 1 / span 6;
+  }
+
+  .about__media {
+    grid-column: 8 / -1;
+    max-width: none;
+  }
+}
+
+
+/* 18. Footer =============================================================== */
 
 .site-footer {
   --surface: var(--moss-950);
@@ -2431,6 +2538,11 @@ body.menu-open .site-header {
   max-width: 30ch;
   margin-top: 1rem;
   color: var(--ink-soft);
+}
+
+.footer__brand .footer__credit {
+  margin-top: 0.75rem;
+  font-size: 0.9375rem;
 }
 
 .footer__brand .logo {
@@ -2537,7 +2649,7 @@ body.menu-open .site-header {
 }
 
 
-/* 18. Cart drawer ========================================================== */
+/* 19. Cart drawer ========================================================== */
 
 dialog {
   color: var(--ink);
@@ -2807,7 +2919,7 @@ dialog {
 }
 
 
-/* 19. Booking dialog and forms ============================================ */
+/* 20. Booking dialog and forms ============================================ */
 
 .modal {
   width: min(540px, calc(100vw - 32px));
@@ -2987,7 +3099,7 @@ fieldset.field {
 }
 
 
-/* 20. Steep timer and toast =============================================== */
+/* 21. Steep timer and toast =============================================== */
 
 .timer {
   --surface: var(--moss-950);
@@ -3149,7 +3261,7 @@ body.has-timer .toast {
 }
 
 
-/* 21. Scroll reveal and motion =========================================== */
+/* 22. Scroll reveal and motion =========================================== */
 
 @keyframes bump {
   0% { transform: scale(1); }
@@ -3249,7 +3361,7 @@ body.has-timer .toast {
 }
 
 
-/* 22. Print ================================================================ */
+/* 23. Print ================================================================ */
 
 @media print {
   body::after,
