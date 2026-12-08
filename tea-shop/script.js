@@ -3,12 +3,12 @@
    Vanilla JavaScript, no dependencies. The page works as plain HTML first;
    everything here layers on top of it.
 
-    0. Config               6. Scroll reveal        12. Newsletter
-    1. Helpers              7. Cart                 13. Booking dialog
-    2. Toast                8. Filter chips         14. Opening hours
-    3. Dialogs              9. Find your tea        15. Photo fallback
-    4. Header              10. Steep timer          16. Footer year
-    5. Mobile nav          11. Form helpers
+    0. Config               6. Cart                 12. Booking dialog
+    1. Helpers              7. Filter chips         13. Opening hours
+    2. Toast                8. Find your tea        14. Photo fallback
+    3. Dialogs              9. Steep timer          15. Footer year
+    4. Header              10. Form helpers
+    5. Mobile nav          11. Newsletter
    ========================================================================== */
 
 (() => {
@@ -84,8 +84,6 @@
     void el.offsetWidth;
     el.classList.add(className);
   };
-
-  document.documentElement.classList.add('js');
 
 
   /* 2. Toast -------------------------------------------------------------- */
@@ -167,7 +165,7 @@
   });
 
 
-  /* 4. Header: translucent once the page scrolls, current section marked --- */
+  /* 4. Header: a rule once the page scrolls, current section marked ------- */
 
   const header = $('.site-header');
   const sentinel = $('#top-sentinel');
@@ -231,24 +229,7 @@
   });
 
 
-  /* 6. Scroll reveal ------------------------------------------------------ */
-
-  const revealables = $$('[data-reveal]');
-  if ('IntersectionObserver' in window) {
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('is-visible');
-        revealObserver.unobserve(entry.target);
-      });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    revealables.forEach((el) => revealObserver.observe(el));
-  } else {
-    revealables.forEach((el) => el.classList.add('is-visible'));
-  }
-
-
-  /* 7. Cart ----------------------------------------------------------------
+  /* 6. Cart ----------------------------------------------------------------
      The catalogue lives in the HTML: any element with data-product-id can be
      sold. Lines are stored as [{ id, qty }] in localStorage. */
 
@@ -472,7 +453,7 @@
   renderCart();
 
 
-  /* 8. Filter chips ------------------------------------------------------- */
+  /* 7. Filter chips ------------------------------------------------------- */
 
   const chips = $$('[data-filter]');
   const productCards = $$('.product');
@@ -506,7 +487,7 @@
   });
 
 
-  /* 9. Find your tea ------------------------------------------------------
+  /* 8. Find your tea ------------------------------------------------------
      Three answers score every tea on the shelf: flavor counts most, then the
      time of day, then mood. In the evening, caffeine costs points. */
 
@@ -620,7 +601,7 @@
   }
 
 
-  /* 10. Steep timer -------------------------------------------------------
+  /* 9. Steep timer --------------------------------------------------------
      One timer at a time. The cup in the timer darkens to the tea's real
      liquor color as it steeps, and a soft two-note chime marks the end. */
 
@@ -784,7 +765,7 @@
   }
 
 
-  /* 11. Form helpers ------------------------------------------------------ */
+  /* 10. Form helpers ------------------------------------------------------ */
 
   const showError = (control, errorEl, message) => {
     if (!errorEl) return;
@@ -810,7 +791,7 @@
   };
 
 
-  /* 12. Newsletter -------------------------------------------------------- */
+  /* 11. Newsletter -------------------------------------------------------- */
 
   const newsletter = $('#newsletter-form');
   if (newsletter) {
@@ -865,7 +846,7 @@
   }
 
 
-  /* 13. Booking dialog ---------------------------------------------------- */
+  /* 12. Booking dialog ---------------------------------------------------- */
 
   const booking = $('#booking');
   if (booking) {
@@ -1001,7 +982,7 @@
   }
 
 
-  /* 14. Opening hours: mark today and say whether the bar is open --------- */
+  /* 13. Opening hours: mark today and say whether the bar is open --------- */
 
   const hours = $('#hours');
   const openStatus = $('#open-status');
@@ -1061,7 +1042,7 @@
   }
 
 
-  /* 15. Photo fallback: a drawn leaf replaces any photo that fails -------- */
+  /* 14. Photo fallback: a drawn leaf replaces any photo that fails -------- */
 
   const markMissing = (img) => img.closest('.media')?.classList.add('is-missing');
   document.addEventListener('error', (event) => {
@@ -1072,7 +1053,7 @@
   });
 
 
-  /* 16. Footer year ------------------------------------------------------- */
+  /* 15. Footer year ------------------------------------------------------- */
 
   $$('[data-year]').forEach((el) => { el.textContent = String(new Date().getFullYear()); });
 })();

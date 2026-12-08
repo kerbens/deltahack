@@ -24,30 +24,30 @@ python3 -m http.server 8000
 ```
 
 Then open http://localhost:8000. Opening `index.html` straight from disk works
-too. Either way the fonts come from Google Fonts, so you need a connection for
-Fraunces and Karla to load.
+too. Either way the font comes from Google Fonts, so you need a connection for
+Archivo to load.
 
 ## Design notes
 
-- **The bowl is the one bold move.** The hero photo sits inside a hand-drawn tea
-  bowl with steam lifting off it, so the first thing you see is a cup holding the
-  hills the leaf grew on. The rest of the page stays quiet around it.
-- **Palette from the brief, checked for contrast.** Rice paper `#efebdd`, moss
-  `#2f4128`, matcha `#8fa05a`, clay `#a9502c` and soft charcoal `#2a2a26`, all as
-  tokens on `:root`. No pure white or black anywhere. Clay buttons carry
-  rice-paper text at 4.9:1.
-- **Type with a soft edge.** Fraunces sets headings and tasting notes. Its SOFT
-  axis rounds the serifs, which suits a slow morning. Karla sets body text at a
-  1.6 line height.
+The page should look like a small shop made it: square photos, one typeface, and
+motion only when you click something.
+
+- **White, forest green and one orange.** White paper, moss green `#1d5235` for
+  buttons and bands, pale matcha `#e3edd9` behind the brewing guide, and ember
+  orange `#c84516` kept for small marks: the logo, the map pin and the cart
+  count. All are tokens on `:root`, and the text colors pass WCAG AA contrast.
+- **One typeface.** Archivo sets everything. Headings use its wide cut
+  (`font-stretch: 112%`) in bold, like the label on a tea tin. Body text stays at
+  normal width with a 1.6 line height.
+- **Plain shapes.** Photos and panels have square corners. Buttons, chips and
+  form fields get a 3 px radius.
 - **Charts that carry real numbers.** The regions ridge plots each region's
   highest farm at its true altitude. Each brewing card shows the color of its
   tea, and the timer cup turns from water to that color as the tea steeps.
-- **Asymmetry on a 12-column grid.** Headings hold the left edge while intros
-  sit offset to the right. The grower's quote overlaps the story photo, and the
-  café photo overlaps the map.
-- **Motion with a job.** One rise as the hero loads, a drifting steam wisp, and a
-  single fade as each section enters. Under `prefers-reduced-motion` all of it
-  stops and the content shows at once.
+- **Motion when you act.** The page doesn't animate on load or on scroll. The
+  cart count bumps when you add a tea, filtered teas slide in, and the drawer,
+  dialog, toast and timer open with a short slide. Under
+  `prefers-reduced-motion` those stop too.
 - **Previews that tell the truth.** With no newsletter, booking or checkout
   service connected, each form checks its input and then says plainly that
   nothing was sent.
@@ -98,10 +98,11 @@ Checked in Chromium with Playwright and axe-core 4.10:
   no console errors.
 - axe-core: zero violations on the page at 375 and 1280 px, in the open cart,
   in the booking dialog showing errors, and on the steep timer.
-- 83 scripted checks: cart add, quantity, remove, saved cart, the one-box limit
+- 84 scripted checks: cart add, quantity, remove, saved cart, the one-box limit
   on subscriptions, filters, every quiz path and the Back button, the timer's
   pause, resume and finish, newsletter and booking validation, the mobile menu,
-  the skip link, a corrupt or blocked localStorage, and reduced motion.
+  the skip link, a corrupt or blocked localStorage, no animation on load or
+  scroll, and reduced motion.
 - 15 regression checks for the code-review fixes. The 12 that target a bug all
   fail on the code from before the fixes, and all 15 pass now.
 
@@ -109,7 +110,7 @@ Checked in Chromium with Playwright and axe-core 4.10:
 
 1. Swap in real photos, reviews and business details.
 2. Connect checkout, the newsletter and bookings through `CONFIG`.
-3. Self-host the two fonts as WOFF2 subsets to drop the Google Fonts request.
+3. Self-host Archivo as a WOFF2 subset to drop the Google Fonts request.
 4. Give each tea its own page with full brewing notes and Product markup.
 5. Add browser tests (Playwright and axe-core) to CI so later edits keep the
    cart, forms and contrast working, and test in Safari and Firefox too. The

@@ -28,7 +28,7 @@ Each file was cropped, resized and saved as WebP. The warm grade comes from the
 | `quiz-spoons-*.webp` | Spoonfuls of different loose-leaf teas on marble | [photo-1563822249366-3efb23b8e0c9](https://images.unsplash.com/photo-1563822249366-3efb23b8e0c9) |
 | `brew-pour-*.webp` | Tea poured from a pitcher into a row of small cups | [photo-1531969179221-3946e6b5a5e7](https://images.unsplash.com/photo-1531969179221-3946e6b5a5e7) |
 | `story-field-*.webp` | Rows of young green plants at sunrise | [photo-1560493676-04071c5f467b](https://images.unsplash.com/photo-1560493676-04071c5f467b) |
-| `visit-cafe-480.webp` | A café counter under hanging plants and wicker lamps | [photo-1600093463592-8e36ae95ef56](https://images.unsplash.com/photo-1600093463592-8e36ae95ef56) |
+| `visit-cafe-*.webp` | A café counter under hanging plants and wicker lamps | [photo-1600093463592-8e36ae95ef56](https://images.unsplash.com/photo-1600093463592-8e36ae95ef56) |
 | `tea-jars-400.webp` | Jars of loose tea (cart thumbnail for subscriptions) | [photo-1563911892437-1feda0179e1b](https://images.unsplash.com/photo-1563911892437-1feda0179e1b) |
 
 ## Made for this site
