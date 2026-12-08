@@ -65,8 +65,8 @@
   --water: #f3eedc;
 
   /* Map */
-  --lake: #c9d3c5;
-  --lake-line: #9fb0a0;
+  --water: #c9d3c5;
+  --water-line: #9fb0a0;
 
   /* Effects */
   --scrim: rgb(30 42 28 / 0.42);
@@ -293,22 +293,6 @@ address {
 
 .skip-link:focus {
   top: 12px;
-}
-
-/* School-project note above the header. */
-.project-note {
-  padding: 0.55rem var(--pad-r) 0.55rem var(--pad-l);
-  background: var(--paper-deep);
-  color: var(--ink-soft);
-  font-size: 0.8125rem;
-  line-height: 1.4;
-  text-align: center;
-  text-wrap: balance;
-}
-
-.project-note a {
-  color: var(--ink);
-  font-weight: 600;
 }
 
 /* The skip link lands here; the page itself needs no focus ring. */
@@ -2182,14 +2166,24 @@ body.menu-open .site-header {
   height: 100%;
 }
 
-.map__lake {
-  fill: var(--lake);
+.map__water {
+  fill: var(--water);
+}
+
+.map__beach {
+  fill: var(--paper-deep);
 }
 
 .map__shore {
   fill: none;
-  stroke: var(--lake-line);
+  stroke: var(--water-line);
   stroke-width: 1.5;
+}
+
+.map__pier {
+  fill: none;
+  stroke: var(--ink-soft);
+  stroke-width: 3;
 }
 
 .map__street {
@@ -2221,11 +2215,20 @@ body.menu-open .site-header {
   font-weight: 600;
 }
 
-.map__label--lake {
+/* Water names in italic, the way printed maps set seas and rivers. */
+.map__label--water {
   font-family: var(--font-display);
   font-style: italic;
   font-weight: 400;
   font-size: 17px;
+}
+
+/* A paper-colored outline keeps cross streets from running through the letters. */
+.map__label--halo {
+  paint-order: stroke;
+  stroke: var(--paper-light);
+  stroke-width: 4px;
+  stroke-linejoin: round;
 }
 
 .map__pin {

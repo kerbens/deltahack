@@ -1,12 +1,12 @@
 # Leaf & Ember
 
 A one-page shop for an organic loose-leaf tea brand with a tasting room in
-Burlington, Vermont. Plain HTML, CSS and JavaScript with no build step and no
-dependencies.
+Deerfield Beach, in Broward County, Florida. Plain HTML, CSS and JavaScript with
+no build step and no dependencies.
 
-Kerbens Prospere of Deerfield Beach, Florida, made it with Claude as a school
-project. The shop is made up. A note at the top of the page says so, and the
-About me section near the bottom introduces Kerbens.
+Kerbens Prospere of Deerfield Beach made it with Claude as a school project. The
+shop is made up. The About me section near the bottom says so and introduces
+Kerbens, and the footer credits the project.
 
 ```
 tea-shop/
@@ -81,9 +81,9 @@ Everything below is sample content written for this mock-up.
   eleven farms, the 2019 founding and the 2.4× auction price all need to be true
   before they go live. In the US, "certified organic" also requires USDA
   certification.
-- **Contact details.** 212 Pine Street, the 555 phone number, the email address,
-  the Instagram and YouTube handles, and the `leafandember.com` URLs in the meta
-  tags and JSON-LD.
+- **Contact details.** The Hillsboro Boulevard location by the Deerfield Beach
+  pier, the 555 phone number, the email address, the Instagram and YouTube
+  handles, and the `leafandember.com` URLs in the meta tags and JSON-LD.
 - **Footer pages.** The Shipping, Privacy, Terms and Accessibility links point
   to pages that don't exist yet.
 - **Photos.** Unsplash placeholders, listed in `images/CREDITS.md`. The Dian Hong

@@ -26,7 +26,7 @@
     newsletterEndpoint: '',   // receives POST { email }
     bookingEndpoint: '',      // receives POST { name, email, date, time, guests }
     shopTimeZone: 'America/New_York',
-    shopPhone: '(802) 555-0142',
+    shopPhone: '(954) 555-0142',
   };
 
   const CART_KEY = 'leaf-ember.cart.v1';
