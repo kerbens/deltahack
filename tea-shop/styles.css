@@ -1407,6 +1407,11 @@ body.menu-open .site-header {
   border-bottom: 1px solid var(--line);
 }
 
+.region__photo {
+  aspect-ratio: 4 / 3;
+  margin-bottom: 0.6rem;
+}
+
 .region h3 {
   font-size: var(--step-2);
 }
@@ -1675,6 +1680,19 @@ body.menu-open .site-header {
   width: 54px;
   height: 70px;
   color: var(--moss-600);
+}
+
+/* Two square photos under the plucking note: the pick, then the leaves. */
+.story__pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  max-width: 28rem;
+  margin-top: 1.75rem;
+}
+
+.story__pair .media {
+  aspect-ratio: 1;
 }
 
 @media (min-width: 900px) {
@@ -2071,6 +2089,32 @@ body.menu-open .site-header {
   aspect-ratio: 3 / 2;
 }
 
+/* A row of three photos from inside the shop. On phones the first one runs
+   full width and the other two share the row under it. */
+.visit__strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.visit__strip > :first-child {
+  grid-column: 1 / -1;
+}
+
+.visit__strip .media {
+  aspect-ratio: 4 / 3;
+}
+
+@media (min-width: 600px) {
+  .visit__strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .visit__strip > :first-child {
+    grid-column: auto;
+  }
+}
+
 @media (min-width: 900px) {
   .visit__grid {
     align-items: center;
@@ -2082,6 +2126,10 @@ body.menu-open .site-header {
 
   .visit__art {
     grid-column: 7 / -1;
+  }
+
+  .visit__strip {
+    grid-column: 1 / -1;
   }
 }
 

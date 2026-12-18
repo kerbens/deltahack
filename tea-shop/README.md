@@ -86,8 +86,9 @@ Everything below is sample content written for this mock-up.
   handles, and the `leafandember.com` URLs in the meta tags and JSON-LD.
 - **Footer pages.** The Shipping, Privacy, Terms and Accessibility links point
   to pages that don't exist yet.
-- **Photos.** Unsplash placeholders, listed in `images/CREDITS.md`. The Dian Hong
-  and Moonlight White photos don't show those teas.
+- **Photos.** Unsplash and Pexels placeholders, listed in `images/CREDITS.md`.
+  The Dian Hong and Moonlight White photos don't show those teas, and the region
+  photos show other farms in those regions.
 - **Prices and hours.**
 
 ## What was tested

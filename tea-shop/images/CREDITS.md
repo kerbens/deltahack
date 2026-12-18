@@ -1,18 +1,23 @@
 # Photo credits
 
 The About me portrait (`about-kerbens-*.webp`) is Kerbens Prospere's own photo.
-It is cropped to 4:5, saved without metadata, and shown without the warm grade.
+It is cropped to 4:5 and saved without metadata.
 
-All other photos are placeholders from [Unsplash](https://unsplash.com), used under the
-[Unsplash License](https://unsplash.com/license): free for commercial and
-non-commercial use, no permission needed. Credit is appreciated, not required.
-Swap them for photos of your own farms, teas and tasting room before launch.
+All other photos are placeholders from two free photo libraries. Swap them for
+photos of your own farms, teas and tasting room before launch.
 
-The photographers' names aren't recorded here. Open each source link, or search
-Unsplash for the photo, to find and credit them.
+- [Unsplash](https://unsplash.com), under the [Unsplash License](https://unsplash.com/license):
+  free for commercial and non-commercial use, no permission needed.
+- [Pexels](https://www.pexels.com), under the [Pexels License](https://www.pexels.com/license/):
+  free to use, no attribution required.
 
-Each file was cropped, resized and saved as WebP. The warm grade comes from the
-`--photo-grade` filter in `styles.css`, so the files stay ungraded.
+Neither license asks for credit, but both libraries appreciate it. The
+photographers' names aren't recorded here. Open each source link to find and
+credit them.
+
+Each file was cropped, resized and saved as WebP. The colors are as shot.
+
+## From Unsplash
 
 | File | Shows | Source |
 | --- | --- | --- |
@@ -31,10 +36,28 @@ Each file was cropped, resized and saved as WebP. The warm grade comes from the
 | `visit-cafe-*.webp` | A café counter under hanging plants and wicker lamps | [photo-1600093463592-8e36ae95ef56](https://images.unsplash.com/photo-1600093463592-8e36ae95ef56) |
 | `tea-jars-400.webp` | Jars of loose tea (cart thumbnail for subscriptions) | [photo-1563911892437-1feda0179e1b](https://images.unsplash.com/photo-1563911892437-1feda0179e1b) |
 
+## From Pexels
+
+Added in the second round of photos: one for each growing region, two for the
+story and three for the visit section. Each region photo's Pexels page places it
+in that country or region, but none of them shows the farms named on the page.
+
+| File | Shows | Source |
+| --- | --- | --- |
+| `region-japan-*.webp` | Rows of trimmed tea bushes on a hillside under a cloudy sky | [Pexels 8528934](https://www.pexels.com/photo/landscape-of-te-plantation-fields-8528934/) |
+| `region-taiwan-*.webp` | Rows of tea bushes curving across a valley in New Taipei | [Pexels 23192930](https://www.pexels.com/photo/aerial-view-of-a-tea-plantation-23192930/) |
+| `region-darjeeling-*.webp` | Tea bushes and a dirt path on a hillside above a misty valley | [Pexels 103875](https://www.pexels.com/photo/aerial-view-of-green-hills-with-paths-103875/) |
+| `region-yunnan-*.webp` | Rings of tea bushes on a Yunnan hilltop, from above | [Pexels 32262523](https://www.pexels.com/photo/aerial-view-of-lush-green-tea-plantation-fields-32262523/) |
+| `story-picking-*.webp` | A hand picking the bud and newest leaves in Yunnan | [Pexels 31756541](https://www.pexels.com/photo/hand-picking-fresh-tea-leaves-in-yunnan-china-31756541/) |
+| `story-basket-*.webp` | A small wooden basket of dark loose tea among tea plants | [Pexels 40747949](https://www.pexels.com/photo/person-holding-wooden-basket-with-loose-tea-leaves-40747949/) |
+| `visit-shelves-*.webp` | Glass jars of loose tea on pale blue shelves | [Pexels 165228](https://www.pexels.com/photo/assorted-jars-on-blue-shelf-cabinets-165228/) |
+| `visit-tasting-*.webp` | A tasting set on a wooden tray, from above | [Pexels 6545442](https://www.pexels.com/photo/a-top-shot-of-a-tea-set-on-a-wooden-table-6545442/) |
+| `visit-pour-*.webp` | Tea poured from a blue and white teapot into small cups | [Pexels 7364044](https://www.pexels.com/photo/woman-poring-tea-into-ceramic-cups-7364044/) |
+
 ## Made for this site
 
-- `og.jpg`: the share image. It puts the hero photo inside the drawn bowl from the
-  hero, next to the wordmark set in Fraunces and Karla (both SIL Open Font License).
+- `og.jpg`: the share image. It sets the wordmark, headline and address in
+  Archivo (SIL Open Font License) beside the hero photo.
 - `apple-touch-icon.png`: the leaf mark on moss green.
 
 A few placeholders don't match their tea. The Dian Hong photo shows milky tea,
